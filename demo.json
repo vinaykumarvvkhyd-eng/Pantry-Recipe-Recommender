@@ -1,0 +1,42 @@
+{
+  "pantry": [],
+  "favourites": {},
+  "meal_plan": {
+    "Monday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    },
+    "Tuesday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    },
+    "Wednesday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    },
+    "Thursday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    },
+    "Friday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    },
+    "Saturday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    },
+    "Sunday": {
+      "Breakfast": null,
+      "Lunch": null,
+      "Dinner": null
+    }
+  },
+  "gemini_api_key": ""
+}

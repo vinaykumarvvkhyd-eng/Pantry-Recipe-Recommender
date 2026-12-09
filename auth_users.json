@@ -1,0 +1,14 @@
+{
+  "demo": {
+    "username": "demo",
+    "display_name": "Chef Demo",
+    "salt": "ca22d16bd02e11d8ca7569d3e79a0dee",
+    "password_hash": "0bdb8f123f6096468bca58b891fe78a8825782b8f71bee7a334f560cba0a51d0"
+  },
+  "vinaykumar": {
+    "username": "vinaykumar",
+    "display_name": "Vinay",
+    "salt": "61158abc330b6fc2308b13173a4ed049",
+    "password_hash": "df76b1d7e2af091a3c25fe3ade424f480ad5c87da452886fd0a7ab0b933a5187"
+  }
+}
